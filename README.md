@@ -1,5 +1,5 @@
-# Cassie Young — Portfolio
+# Cassie Yang — Portfolio
 
-Personal portfolio of Cassie Young, Master of Management in Analytics (MMA) student at McGill University, focused on data analytics and finance.
+Personal portfolio of Cassie Yang, Master of Management in Analytics (MMA) student at McGill University, focused on data analytics and finance.
 
 Live site: https://cass1eoo.github.io
