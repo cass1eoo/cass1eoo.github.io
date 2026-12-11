@@ -1,370 +1,153 @@
-<!-- Generated with Claude -->
-
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Business Analytics Portfolio</title>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cassie Young | Portfolio</title>
+<meta name="description" content="Cassie Young: McGill MMA student in data analytics and finance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121214;--wash:#1b1b20;--ink:#f2efe9;--muted:#b4ada2;--card:#1a1a1e;--soft:#25242a;--line:#2f2e35;--accent:#d4b483;--accent-text:#dfc59a;--on-accent:#121214}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wave{position:absolute;top:0;left:0;width:100%;height:420px;pointer-events:none}
+.wrap{position:relative;max-width:1000px;margin:0 auto;padding:64px 20px 88px;display:flex;flex-direction:column;gap:40px}
+header{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.ring{padding:5px;border-radius:50%;background:var(--card);box-shadow:0 0 0 2px var(--accent)}
+.photo{display:block;width:136px;height:136px;border-radius:50%;object-fit:cover;background:var(--soft)}
+h1{margin:6px 0 0;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(34px,6vw,44px);letter-spacing:-.02em}
+.sub{margin:0;font-size:17px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.chip{padding:6px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:13px;font-weight:500}
+.links{display:flex;gap:12px;margin-top:4px}
+.btn{display:inline-flex;align-items:center;padding:11px 20px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;border:1px solid var(--line);background:var(--card);transition:transform .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.tabs{align-self:center;display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:6px;border-radius:999px;background:var(--card);border:1px solid var(--line);box-shadow:0 6px 20px -12px rgba(0,0,0,.6)}
+.tab{border:0;cursor:pointer;padding:11px 22px;border-radius:999px;font:600 14px Inter,sans-serif;background:transparent;color:var(--ink);transition:background .2s ease,color .2s ease}
+.tab[aria-selected="true"]{background:var(--accent);color:var(--on-accent)}
+.tab:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.panel[hidden]{display:none}
+.about{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,5vw,40px);display:flex;flex-direction:column;gap:18px}
+.about p{margin:0;font-size:17px;line-height:1.75}
+.goal{border-radius:16px;background:var(--soft);padding:20px 24px;display:flex;flex-direction:column;gap:6px}
+.eyebrow{font-size:12px!important;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -18px rgba(0,0,0,.7)}
+.band{position:relative;height:112px;display:flex;align-items:flex-end;padding:18px 22px}
+.band svg.lines{position:absolute;inset:0;width:100%;height:100%}
+.badge{position:relative;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:#fff;letter-spacing:.02em}
+.icon{width:38px;height:38px;border-radius:12px;background:rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center}
+.body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.body h3{margin:0;font-family:'Plus Jakarta Sans',sans-serif;font-size:18px;font-weight:700;line-height:1.3}
+.meta{align-self:flex-start;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--accent-text);font-size:12px;font-weight:600}
+.body p{margin:0;font-size:14.5px;line-height:1.65;color:var(--muted)}
+.more{margin-top:auto;font-size:14px;font-weight:600;color:var(--accent-text);text-decoration:none}
+.more:hover{text-decoration:underline}
+footer{text-align:center;font-size:13px;color:var(--muted)}
+@media (max-width:640px){.wave{height:300px}}
+</style>
+</head>
+<body>
+<svg class="wave" aria-hidden="true" viewBox="0 0 1440 420" preserveAspectRatio="none">
+  <path d="M0 0H1440V260C1180 340 980 200 720 250C460 300 260 380 0 300Z" fill="#1b1b20"/>
+  <path d="M0 330C260 400 470 300 730 280C990 260 1190 350 1440 290" fill="none" stroke="#d4b483" stroke-opacity=".35" stroke-width="2"/>
+</svg>
+<div class="wrap">
+  <header>
+    <div class="ring"><img src="Professional_Photo.png" class="photo" alt="Cassie Young"></div>
+    <h1>Cassie Young</h1>
+    <p class="sub">McGill MMA student · Data analytics &amp; finance</p>
+    <div class="chips"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">R</span><span class="chip">Stata</span><span class="chip">Excel</span></div>
+    <nav class="links">
+      <a class="btn primary" href="https://www.linkedin.com/in/cassie-young0119" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/cass1eoo" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
 
-    <style>
-      /* ============================================================
-       BASIC STYLES — students can tweak colors/fonts here
-       ============================================================ */
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
+  <div class="tabs" role="tablist" aria-label="Sections">
+    <button class="tab" role="tab" aria-selected="true" aria-controls="about" id="t-about">About Me</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="experience" id="t-experience">Experience</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="projects" id="t-projects">Projects</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="volunteer" id="t-volunteer">Volunteer</button>
+  </div>
 
-      body {
-        font-family: Arial, Helvetica, sans-serif;
-        color: #222;
-        background: #f7f7f7;
-        line-height: 1.5;
-      }
+  <section id="about" class="panel about" role="tabpanel" aria-labelledby="t-about">
+    <p>Hello! I'm Cassie, a Master of Management in Analytics (MMA) student at McGill University. I bring a strong foundation in finance (ranked 1/116 at Shanghai Ocean University) and research experience from UC Riverside.</p>
+    <div class="goal">
+      <p class="eyebrow">Career goal</p>
+      <p>Roles in data analytics, financial analysis and quantitative research, where data-driven problem solving shapes strategic decisions.</p>
+    </div>
+  </section>
+  <section id="experience" class="panel grid" role="tabpanel" aria-labelledby="t-experience" hidden></section>
+  <section id="projects" class="panel grid" role="tabpanel" aria-labelledby="t-projects" hidden></section>
+  <section id="volunteer" class="panel grid" role="tabpanel" aria-labelledby="t-volunteer" hidden></section>
 
-      .container {
-        max-width: 900px;
-        margin: 0 auto;
-        padding: 40px 20px;
-      }
+  <footer>© Cassie Young</footer>
+</div>
 
-      /* ---------- HEADER (photo + name + subheading) ---------- */
-      header {
-        text-align: center;
-        margin-bottom: 30px;
-      }
-
-      /* Empty space for photo — replace with your own <img> if you like */
-      .photo {
-        width: 140px;
-        height: 140px;
-        border-radius: 50%;
-        background: #ddd;
-        border: 2px dashed #aaa;
-        margin: 0 auto 16px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #888;
-        font-size: 13px;
-      }
-
-      header h1 {
-        font-size: 28px;
-        margin-bottom: 6px;
-      } /* NAME */
-      header p {
-        font-size: 16px;
-        color: #555;
-      } /* EXPERIENCES */
-
-      /* ---------- TABS ---------- */
-      .tabs {
-        display: flex;
-        justify-content: center;
-        gap: 10px;
-        margin-bottom: 24px;
-      }
-
-      .tab-button {
-        padding: 10px 22px;
-        border: 1px solid #ccc;
-        background: #fff;
-        cursor: pointer;
-        font-size: 15px;
-        border-radius: 4px;
-      }
-
-      .tab-button.active {
-        background: #2c3e50;
-        color: #fff;
-        border-color: #2c3e50;
-      }
-
-      /* ---------- TAB CONTENT ---------- */
-      .tab-content {
-        display: none;
-      }
-      .tab-content.active {
-        display: block;
-      }
-
-      .panel {
-        background: #fff;
-        border: 1px solid #eee;
-        border-radius: 6px;
-        padding: 24px;
-      }
-
-      /* ---------- PROJECT CARDS (1 x 3 grid) ---------- */
-      .cards {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 16px;
-      }
-
-      .card {
-        border: 1px solid #eee;
-        border-radius: 6px;
-        overflow: hidden;
-        background: #fff;
-      }
-
-      /* Empty space for project photo */
-      .card-photo {
-        height: 120px;
-        background: #ddd;
-        border-bottom: 1px dashed #aaa;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #888;
-        font-size: 12px;
-      }
-
-      .card-text {
-        padding: 14px;
-      }
-      .card-text h3 {
-        font-size: 16px;
-        margin-bottom: 6px;
-      }
-      .card-text p {
-        font-size: 14px;
-        color: #555;
-      }
-
-      /* ---------- MOBILE: stack cards vertically ---------- */
-      @media (max-width: 640px) {
-        .cards {
-          grid-template-columns: 1fr;
-        }
-      }
-    </style>
-  </head>
-
-  <body>
-    <div class="container">
-      <!-- ============================================================
-         HEADER: photo, name, experiences
-         ============================================================ -->
-      <header>
-        <img src="Professional_Photo.png" class="photo" alt="Cassie Young">
-
-        <h1>Cassie Young</h1>
-        <p>McGill Business Analytics Student <br> SQL · Python · Stata · R · Excel </p>
-        <p>
-          Connect with me: 
-          <a href="https://www.linkedin.com/in/cassie-young0119" target="_blank">LinkedIn</a> | 
-          <a href="https://github.com/cass1eoo" target="_blank">GitHub</a>
-        </p>
-      </header>
-
-      <!-- ============================================================
-         TABS
-         ============================================================ -->
-      <div class="tabs">
-        <button class="tab-button active" onclick="showTab('about')">
-          About Me
-        </button>
-        <button class="tab-button" onclick="showTab('experience')">
-          Experience
-        </button>
-        <button class="tab-button" onclick="showTab('projects')">
-          Projects
-        </button>
-        <button class="tab-button" onclick="showTab('community')">
-          Volunteer
-        </button>
+<script>
+const I = {
+  chart: 'M3 3v18h18M7 15l4-4 3 3 5-6',
+  leaf: 'M5 19c8 0 14-6 14-14-8 0-14 6-14 14zM5 19l7-7',
+  trend: 'M3 17l6-6 4 4 8-8M15 7h6v6',
+  case: 'M4 8h16v11H4zM9 8V5h6v3',
+  cap: 'M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5',
+  spark: 'M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z',
+  heart: 'M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z',
+  users: 'M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3.3 2.7-6 6-6s6 2.7 6 6',
+  wave: 'M2 12c3 0 3-3 6-3s3 3 6 3 3-3 6-3',
+  shield: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z'
+};
+const TINTS = ['#2c3e50', '#6b5432', '#2f4f4a', '#4a3b52'];
+const DATA = {
+  experience: [
+    { label: 'Quantitative Research', icon: I.chart, title: 'Research Assistant @ UC Riverside', meta: '10/2025 – 05/2026', text: 'Cleaned 914,000+ U.S. financial firm records and built systemic-risk measures (VaR, CoVaR via quantile regression) to assess global financial stability.' },
+    { label: 'ESG Research', icon: I.leaf, title: "RA Intern @ Int'l Inst. of Green Finance", meta: '03/2024 – 04/2024', text: 'ESG research on 8+ companies, analyzing governance structures; wrote a research brief on ESG governance in China.' },
+    { label: 'Investment Advisory', icon: I.trend, title: 'Investment Advisory Intern @ Dingzhicheng', meta: '01/2024 – 02/2024', text: 'Real-time market intelligence and tailored investment ideas for 15+ clients; fundamental research on 10+ listed companies.' },
+    { label: 'Finance', icon: I.case, title: 'Finance Intern @ Jiewang Legal', meta: '06/2023 – 09/2023', text: 'Automated processing of 5,000+ records, cutting manual time by 40%; built enhanced Excel financial models.' }
+  ],
+  projects: [
+    { label: 'Predictive Modeling', icon: I.spark, title: 'Will It Fund? Predicting Kickstarter Success', meta: 'Python · statsmodels · scikit-learn', text: 'Logistic regression on 15,006 campaigns (test AUC 0.81), turned into a pre-launch risk checker. In a 5-person team, I led results visualization and interpretation.', link: 'https://github.com/cass1eoo/MGSC661-final-project' },
+    { label: 'Graduation Thesis', icon: I.cap, title: 'Climate Policy & Ag-Price Volatility', meta: 'R · Stata · Econometrics', text: 'VAR and GARCH-type models on 23 years of agricultural commodity data to trace climate-policy uncertainty spillovers.' }
+  ],
+  volunteer: [
+    { label: 'Community Sanitation', icon: I.heart, title: 'Community Sanitation Volunteer', meta: '07/2024', text: 'Organized and joined community clean-ups to improve neighborhood living conditions.' },
+    { label: 'Commencement', icon: I.cap, title: 'Commencement Volunteer', meta: '06/2024', text: 'Supported graduation operations, photography coordination and ceremony logistics.' },
+    { label: 'Community Relations', icon: I.users, title: 'Community Relations Volunteer', meta: '07/2023', text: 'Helped resolve local resident concerns and facilitated communication.' },
+    { label: 'Beach Cleanup', icon: I.wave, title: 'Beach Cleanup Volunteer', meta: '05/2023', text: 'Shoreline waste removal promoting marine protection and sustainability awareness.' },
+    { label: 'Epidemic Prevention', icon: I.shield, title: 'Epidemic Prevention Volunteer', meta: '08/2022', text: 'Coordinated testing queues and resident registration during large-scale pandemic response.' }
+  ]
+};
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+for (const [id, items] of Object.entries(DATA)) {
+  document.getElementById(id).innerHTML = items.map((c, i) => {
+    const tint = TINTS[i % TINTS.length];
+    return `<article class="card">
+      <div class="band" style="background:${tint}">
+        <svg class="lines" aria-hidden="true" viewBox="0 0 320 112" preserveAspectRatio="none"><path d="M0 78C70 52 120 104 190 80C250 60 285 40 320 52" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><path d="M0 96C80 74 140 112 210 94C260 82 295 70 320 76" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/></svg>
+        <div class="badge"><span class="icon"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="${tint}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${c.icon}"/></svg></span>${esc(c.label)}</div>
       </div>
-
-      <!-- ---------- TAB 1: ABOUT ME ---------- -->
-      <div id="about" class="tab-content active">
-        <div class="panel">
-          <p>
-            Hello! I am Cassie Yang, currently a Master of Management in Analytics (MMA) student at McGill University. I have a strong academic foundation in Finance (Ranked 1/116) from Shanghai Ocean University and previously completed a Master of Business Preparation Program at UC Riverside.
-          </p>
-          <br>
-          <p>
-            <strong>Career Goal:</strong> I am actively seeking roles in Data Analytics, Financial Analysis, and Quantitative Research where I can leverage my data-driven problem-solving skills to drive strategic business decisions.
-          </p>
-        </div>
+      <div class="body">
+        <h3>${esc(c.title)}</h3>
+        <span class="meta">${esc(c.meta)}</span>
+        <p>${esc(c.text)}</p>
+        ${c.link ? `<a class="more" href="${c.link}" target="_blank" rel="noopener">View on GitHub →</a>` : ''}
       </div>
-
-      <!-- ---------- TAB 2: EXPERIENCE ---------- -->
-      <div id="experience" class="tab-content">
-        <div class="cards">
-          
-          <div class="card">
-            <div class="card-photo" style="background:#2c3e50; color:white; font-size:16px;">
-              📊 Quantitative Research
-            </div>
-            <div class="card-text">
-              <h3>Research Assistant @ UC Riverside</h3>
-              <p><strong>10/2025 - 05/2026</strong></p>
-              <br>
-              <p>Cleaned over 914,000 U.S. financial firm records and constructed systemic risk measures (including VaR and CoVaR via Quantile Regression) to evaluate global financial stability.</p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-photo" style="background:#27ae60; color:white; font-size:16px;">
-              🌱 ESG Research
-            </div>
-            <div class="card-text">
-              <h3>RA Intern @ Int'l Inst. of Green Finance</h3>
-              <p><strong>03/2024 - 04/2024</strong></p>
-              <br>
-              <p>Conducted ESG research on 8+ companies, analyzing corporate governance structures and produced a research brief on ESG governance in China.</p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-photo" style="background:#e67e22; color:white; font-size:16px;">
-              📈 Investment Advisory
-            </div>
-            <div class="card-text">
-              <h3>Investment Advisory Intern @ Dingzhicheng</h3>
-              <p><strong>01/2024 - 02/2024</strong></p>
-              <br>
-              <p>Provided real-time market intelligence and tailored investment ideas to 15+ retail and institutional clients, conducting fundamental research on 10+ listed companies.</p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-photo" style="background:#7f8c8d; color:white; font-size:16px;">
-              💼 Finance Internship
-            </div>
-            <div class="card-text">
-              <h3>Finance Intern @ Jiewang Legal</h3>
-              <p><strong>06/2023 - 09/2023</strong></p>
-              <br>
-              <p>Automated data processing workflows to analyze 5,000+ records, reducing manual processing time by 40%. Developed enhanced Excel-based financial models.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- ---------- TAB 3: PROJECTS ---------- -->
-      <div id="projects" class="tab-content">
-        <div class="cards">
-
-          <div class="card">
-            <div class="card-photo" style="background:#1f6f8b; color:white; font-size:16px;">
-              🚀 Will It Fund?
-            </div>
-            <div class="card-text">
-              <h3>Predicting Kickstarter Success</h3>
-              <p><strong>Tools:</strong> Python, statsmodels, scikit-learn</p>
-              <br>
-              <p>Built a logistic regression on 15,006 Kickstarter campaigns to predict funding success from pre-launch features (test AUC 0.81) and turned it into a pre-launch risk checker. In a 5-person team, I led the results visualization and interpretation: odds ratios, the goal × duration interaction, and recommendations for creators and investors.</p>
-              <br>
-              <p><a href="https://github.com/cass1eoo/MGSC661-final-project" target="_blank" rel="noopener">View on GitHub →</a></p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-photo" style="background:#34495e; color:white; font-size:16px;">
-              🎓 Graduation Thesis
-            </div>
-            <div class="card-text">
-              <h3>Climate Policy & Ag-Price Volatility</h3>
-              <p><strong>Tools:</strong> R, Stata, Econometric Modeling</p>
-              <br>
-              <p>Conducted empirical volatility modeling (VAR, GARCH-type) across agricultural commodities using 23 years of data to assess the dynamic spillover of climate policy uncertainty shocks.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-      <!-- ---------- TAB 4: COMMUNITY ---------- -->
-      <div id="community" class="tab-content">
-        <div class="cards">
-
-          <div class="card">
-            <div class="card-photo" style="background:#27ae60; color:white; font-size:16px;">
-              🧹 Community Sanitation
-            </div>
-            <div class="card-text">
-              <h3>Community Sanitation Volunteer</h3>
-              <p><strong>07/2024</strong></p>
-              <br>
-              <p>Contributed to public health efforts by organizing and participating in community space cleanups and improving neighborhood living conditions.</p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-photo" style="background:#8e44ad; color:white; font-size:16px;">
-              🎓 Commencement
-            </div>
-            <div class="card-text">
-              <h3>Commencement Volunteer</h3>
-              <p><strong>06/2024</strong></p>
-              <br>
-              <p>Supported graduation event operations, assisting with photography coordination and ceremonial logistics to ensure smooth proceedings.</p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-photo" style="background:#e67e22; color:white; font-size:16px;">
-              🤝 Community Relations
-            </div>
-            <div class="card-text">
-              <h3>Community Relations Volunteer</h3>
-              <p><strong>07/2023</strong></p>
-              <br>
-              <p>Assisted in resolving local resident concerns, facilitating communication and helping maintain a harmonious community environment.</p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-photo" style="background:#16a085; color:white; font-size:16px;">
-              🌊 Beach Cleanup
-            </div>
-            <div class="card-text">
-              <h3>Beach Cleanup Volunteer</h3>
-              <p><strong>05/2023</strong></p>
-              <br>
-              <p>Participated in shoreline waste removal efforts, promoting marine environmental protection and community sustainability awareness.</p>
-            </div>
-          </div>
-
-          <div class="card">
-            <div class="card-photo" style="background:#2980b9; color:white; font-size:16px;">
-              🛡️ Epidemic Prevention
-            </div>
-            <div class="card-text">
-              <h3>Epidemic Prevention Volunteer</h3>
-              <p><strong>08/2022</strong></p>
-              <br>
-              <p>Helped coordinate nucleic acid testing queue management and resident registration, enhancing efficiency of large-scale pandemic response operations.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-
-    <!-- ============================================================
-       SIMPLE TAB SWITCHING SCRIPT
-       ============================================================ -->
-    <script>
-      function showTab(id) {
-        // hide all tab contents
-        document.querySelectorAll(".tab-content").forEach(function (el) {
-          el.classList.remove("active");
-        });
-        // remove active state from all buttons
-        document.querySelectorAll(".tab-button").forEach(function (btn) {
-          btn.classList.remove("active");
-        });
-        // show the selected tab + highlight the clicked button
-        document.getElementById(id).classList.add("active");
-        event.target.classList.add("active");
-      }
-    </script>
-  </body>
+    </article>`;
+  }).join('');
+}
+const tabs = [...document.querySelectorAll('.tab')];
+tabs.forEach(t => t.addEventListener('click', () => {
+  tabs.forEach(x => {
+    const on = x === t;
+    x.setAttribute('aria-selected', on);
+    document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+  });
+}));
+</script>
+</body>
 </html>
